@@ -1,0 +1,368 @@
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background:
+        radial-gradient(circle at top left, #30106b, transparent 35%),
+        radial-gradient(circle at bottom right, #250c58, transparent 35%),
+        #08051b;
+    color: white;
+    padding: 35px 8%;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+/* =================================
+   MAIN TITLE
+================================= */
+
+body > h1:first-of-type {
+    font-size: 42px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-shadow: 0 0 20px #a855f7;
+    margin-top: 25px;
+}
+
+body > p:first-of-type {
+    text-align: center;
+    color: #d6baff;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+/* =================================
+   SECTION HEADINGS
+================================= */
+
+h1 {
+    color: #e0b7ff;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #d9a5ff;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+h3 {
+    color: #e5c4ff;
+    font-size: 19px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+p {
+    color: #d0c5e8;
+    font-size: 14px;
+}
+
+/* =================================
+   DIVIDER
+================================= */
+
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #8b32ff,
+        #e0aaff,
+        #8b32ff,
+        transparent
+    );
+    margin: 40px 0;
+    box-shadow: 0 0 12px #a855f7;
+}
+
+/* =================================
+   SECTION TITLE DESIGN
+================================= */
+
+body > h1:not(:first-of-type) {
+    background: linear-gradient(
+        90deg,
+        #5716a5,
+        #32106b,
+        transparent
+    );
+    border-left: 5px solid #c084fc;
+    padding: 12px 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.2);
+    margin-top: 25px;
+}
+
+/* =================================
+   VIDEO DESIGN
+================================= */
+
+video {
+    display: block;
+    width: 280px;
+    max-width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border: 3px solid #a855f7;
+    border-radius: 18px;
+    margin: 20px auto;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+    background: #160b35;
+}
+
+/* =================================
+   MUSIC PLAYER
+================================= */
+
+audio {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin: 12px 0 20px;
+    border-radius: 30px;
+    filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.3));
+}
+
+/* =================================
+   MUSIC TITLES
+================================= */
+
+h3 {
+    border-left: 4px solid #b76aff;
+    padding-left: 12px;
+}
+
+/* =================================
+   YOUTUBE VIDEO
+================================= */
+
+iframe {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 3px solid #a855f7;
+    border-radius: 18px;
+    margin: 20px auto;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.4);
+}
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+ul {
+    background: rgba(112, 55, 175, 0.15);
+    border: 1px solid rgba(192, 132, 252, 0.4);
+    border-radius: 15px;
+    padding: 20px 40px;
+    margin: 20px 0;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.15);
+}
+
+li {
+    color: #e1d1f5;
+    padding: 5px 0;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+body > p:nth-last-of-type(-n+3) {
+    text-align: center;
+    color: #c9a9ed;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* =================================
+   HOVER ANIMATIONS
+================================= */
+
+video,
+audio,
+iframe,
+ul {
+    transition: 0.3s ease;
+}
+
+video:hover,
+iframe:hover {
+    box-shadow: 0 0 30px #a855f7;
+    border-color: #e0aaff;
+}
+
+ul:hover {
+    transform: translateY(-3px);
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media screen and (max-width: 900px) {
+
+    body {
+        padding: 25px 5%;
+    }
+
+    body > h1:first-of-type {
+        font-size: 34px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+}
+
+/* =================================
+   PHONE RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 20px 15px;
+        background:
+            radial-gradient(circle at top, #321064, transparent 40%),
+            #08051b;
+    }
+
+    /* Main title */
+
+    body > h1:first-of-type {
+        font-size: 27px;
+        line-height: 1.3;
+        text-align: center;
+        margin-top: 15px;
+        letter-spacing: 0;
+    }
+
+    body > p:first-of-type {
+        font-size: 12px;
+        padding: 0 8px;
+    }
+
+    /* Section headings */
+
+    body > h1:not(:first-of-type) {
+        font-size: 20px;
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    p {
+        font-size: 13px;
+    }
+
+    /* Video */
+
+    video {
+        width: 100%;
+        max-width: 300px;
+        height: 350px;
+        margin: 18px auto;
+    }
+
+    /* Audio player */
+
+    audio {
+        width: 100%;
+        max-width: 100%;
+        margin: 12px 0 20px;
+    }
+
+    /* YouTube */
+
+    iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        border-radius: 12px;
+    }
+
+    /* About list */
+
+    ul {
+        padding: 15px 30px;
+        font-size: 13px;
+    }
+
+    li {
+        font-size: 12px;
+    }
+
+    /* Divider */
+
+    hr {
+        margin: 28px 0;
+    }
+
+    /* Footer */
+
+    body > p:nth-last-of-type(-n+3) {
+        font-size: 11px;
+    }
+
+}
+
+/* =================================
+   SMALL PHONE RESPONSIVE
+================================= */
+
+@media screen and (max-width: 380px) {
+
+    body {
+        padding: 15px 12px;
+    }
+
+    body > h1:first-of-type {
+        font-size: 24px;
+    }
+
+    body > h1:not(:first-of-type) {
+        font-size: 18px;
+    }
+
+    video {
+        height: 300px;
+    }
+
+}
+
+
